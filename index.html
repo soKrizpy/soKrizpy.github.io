@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <!-- Metadata dasar halaman dan koneksi ke stylesheet utama. -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DISADA - Disaster and First Aid Awareness</title>
+    <link rel="stylesheet" href=".\css\style.css" />
+  </head>
+
+  <body>
+    <!-- app-shell adalah pembungkus utama seluruh aplikasi single-page ini. -->
+    <div class="app-shell">
+      <!-- Header statis aplikasi. Isi dinamis utama akan dirender di elemen <main>. -->
+      <header class="app-header">
+        <h1>DISADA</h1>
+        <p>Disaster and First Aid Awareness</p>
+      </header>
+
+      <!-- Semua tampilan aktif dirender oleh JavaScript ke dalam #app. -->
+      <main id="app" class="app-content" aria-live="polite"></main>
+
+      <!-- Footer informatif yang selalu tampil di bawah aplikasi. -->
+      <footer class="app-footer">
+        <small>Simulasi edukasi gempa & P3K sederhana berbasis web.</small>
+      </footer>
+    </div>
+
+    <!-- main.js menjadi titik masuk seluruh alur aplikasi. -->
+    <script type="module" src=".\js\main.js"></script>
+  </body>
+</html>
